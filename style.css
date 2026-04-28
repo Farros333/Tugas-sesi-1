@@ -1,0 +1,175 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+
+.Container-Header {
+    display: flex;
+    height: 80px;
+    border-top: solid 3px gray;
+    border-bottom: solid 3px gray; 
+}
+
+.Button {
+    display: flex;
+    justify-content: right;
+    align-items: right;
+    width: 100%;
+}
+
+.Grid {
+    display: grid; 
+    grid-template-columns: 1fr 1fr;
+    border-bottom: solid 3px gray;
+}
+
+.List {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    list-style-type: none;
+    background-color: white;
+}
+
+/* isi */
+.Div-1 {
+    margin-top: 50px;
+    margin-left: 50px;
+}
+
+.Gambar {
+    width: 800px; 
+    height: 500px; 
+}
+
+.gambar-beneran {
+    height: 90%;
+    width: 90%;
+    margin-top: 25px;
+    margin-left: 30px;
+}
+
+.Judul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.Paragraf-1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.Grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 100%;
+    width: 100%;
+    padding: 30px;
+    margin: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.Container-Paragraf-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    height: 30px;
+    width: 400px;
+    background-color: rgb(221, 221, 221);
+    border-radius: 10px;
+}
+
+.Container-Paragraf-3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    height: 30px;
+    width: 400px;
+    background-color: rgb(221, 221, 221);
+    border-radius: 10px;
+}
+
+.Container-Paragraf-4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    height: 30px;
+    width: 400px;
+    background-color: rgb(221, 221, 221);
+    border-radius: 10px;
+}
+
+.Container-Paragraf-5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    height: 30px;
+    width: 400px;
+    margin-top: 40px;
+    background-color: rgb(221, 221, 221);
+    border-radius: 10px;
+}
+
+.Container-Paragraf-6 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    height: 30px;
+    width: 400px;
+    margin-top: 40px;
+    background-color: rgb(221, 221, 221);
+    border-radius: 10px;
+}
+
+.Container-Paragraf-7 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    height: 30px;
+    width: 400px;
+    margin-top: 40px;
+    background-color: rgb(221, 221, 221);
+    border-radius: 10px;
+}
+
+.Grid-4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 30px
+}
+
+.Card-1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid black;
+    margin: 10px;
+}
+
+.Card-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid black;
+    margin: 10px;
+}
+
+.Card-3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid black;
+    margin: 10px;
+}
